@@ -1,0 +1,312 @@
+[
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/index.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/index.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/ErrorResult.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/ErrorResult.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/OkResult.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/OkResult.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/Result.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/Result.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/index.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/results/index.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/utils/createResult.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/utils/createResult.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/utils/index.d.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/dist/utils/index.js",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/eslint.config.mjs",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/examples.ts",
+		"messages": [
+			{
+				"ruleId": "no-undef",
+				"severity": 2,
+				"message": "'setTimeout' is not defined.",
+				"line": 13,
+				"column": 52,
+				"nodeType": "Identifier",
+				"messageId": "undef",
+				"endLine": 13,
+				"endColumn": 62
+			},
+			{
+				"ruleId": "no-undef",
+				"severity": 2,
+				"message": "'console' is not defined.",
+				"line": 39,
+				"column": 5,
+				"nodeType": "Identifier",
+				"messageId": "undef",
+				"endLine": 39,
+				"endColumn": 12
+			},
+			{
+				"ruleId": "no-undef",
+				"severity": 2,
+				"message": "'console' is not defined.",
+				"line": 42,
+				"column": 5,
+				"nodeType": "Identifier",
+				"messageId": "undef",
+				"endLine": 42,
+				"endColumn": 12
+			},
+			{
+				"ruleId": "no-undef",
+				"severity": 2,
+				"message": "'console' is not defined.",
+				"line": 45,
+				"column": 5,
+				"nodeType": "Identifier",
+				"messageId": "undef",
+				"endLine": 45,
+				"endColumn": 12
+			},
+			{
+				"ruleId": "no-undef",
+				"severity": 2,
+				"message": "'console' is not defined.",
+				"line": 49,
+				"column": 1,
+				"nodeType": "Identifier",
+				"messageId": "undef",
+				"endLine": 49,
+				"endColumn": 8
+			}
+		],
+		"suppressedMessages": [],
+		"errorCount": 5,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"source": "import { Err, Ok, Result } from './results';\nimport { createResult } from './utils';\n\nconst f = (): Result<number, string> => {\n    const x = 7;\n\n    if (x > 5) {\n        return Ok(x);\n    }\n    return Err('Blah Blah');\n};\n\nconst sleep = (ms: number) => new Promise((res) => setTimeout(res, ms));\n\nconst composed = createResult((Ok, Err) => {\n    const x = 5;\n    if (x % 2 === 1) {\n        Ok(x);\n    }\n    Err('even number');\n});\n\nconst asyncComputed = createResult(async (Ok) => {\n    await sleep(200);\n    Ok(2);\n});\n\nconst asyncF = async () => {\n    await sleep(1000);\n    const x = 6;\n    if (x % 2 === 0) {\n        return Ok(x);\n    }\n    return Err('error in async function');\n};\n\n(async () => {\n    const result = await composed;\n    console.log(result.expect('bad shit with result'));\n\n    const result1 = await asyncComputed;\n    console.log(result1.expect('Error with async composer'));\n\n    const result2 = await asyncF();\n    console.log(result2.expect('Error with async func'));\n})();\n\nconst result = f();\nconsole.log(result.expect('error in sync result'));\n",
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/index.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/results/ErrorResult.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/results/OkResult.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/results/Result.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/results/index.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/utils/createResult.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	},
+	{
+		"filePath": "/Users/matanelgordon/Desktop/Projects/rust-result-js/src/utils/index.ts",
+		"messages": [],
+		"suppressedMessages": [],
+		"errorCount": 0,
+		"fatalErrorCount": 0,
+		"warningCount": 0,
+		"fixableErrorCount": 0,
+		"fixableWarningCount": 0,
+		"usedDeprecatedRules": []
+	}
+]

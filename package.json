@@ -1,0 +1,27 @@
+{
+  "name": "eslint-analyzer",
+  "version": "1.0.0",
+  "description": "LLM-Ready SQL queries on eslint errors in your project.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@duckdb/node-api": "1.4.0-r.1",
+    "bulma": "^1.0.4",
+    "chalk": "^5.6.2",
+    "express": "^5.1.0",
+    "lodash": "^4.17.21",
+    "normalize.css": "^8.0.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^20"
+  }
+}
