@@ -50,7 +50,7 @@ pnpm install
 pnpm start
 ```
 
-<img width="780" height="424" alt="image" src="https://github.com/user-attachments/assets/36704dd8-c990-436a-97c4-72991e845701" />
+<img width="1176" height="325" alt="image" src="https://github.com/user-attachments/assets/3687d73b-c5cc-44b5-a28a-13c3606f01fe" />
 
 The application will be available at `http://localhost:3000`
 
