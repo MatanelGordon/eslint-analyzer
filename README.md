@@ -77,10 +77,6 @@ eslint packages/backend --format json --output-file backend.json
 
 ## Useful Queries
 
-<div align="center">
-  <img src="src/static/icon.png" alt="ESLint Analyzer Icon" width="64" height="64">
-</div>
-
 Here are some LLM-made practical SQL queries to analyze your ESLint data:
 
 ### Total Errors and Warnings Count
