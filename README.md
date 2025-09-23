@@ -1,5 +1,9 @@
 # ESLint Analyzer
 
+<div align="center">
+  <img src="src/static/icon.png" alt="ESLint Analyzer Icon" width="128" height="128">
+</div>
+
 > LLM-Ready SQL queries on ESLint errors in your project
 
 A powerful tool for analyzing ESLint output with SQL queries, perfect for understanding code quality patterns and planning migration strategies.
@@ -72,6 +76,10 @@ eslint packages/backend --format json --output-file backend.json
 5. Multiple files can be uploaded for monorepo analysis
 
 ## Useful Queries
+
+<div align="center">
+  <img src="src/static/icon.png" alt="ESLint Analyzer Icon" width="64" height="64">
+</div>
 
 Here are some LLM-made practical SQL queries to analyze your ESLint data:
 
