@@ -73,7 +73,7 @@ eslint packages/backend --format json --output-file backend.json
 
 ## Useful Queries
 
-Here are some practical SQL queries to analyze your ESLint data:
+Here are some LLM-made practical SQL queries to analyze your ESLint data:
 
 ### Total Errors and Warnings Count
 
