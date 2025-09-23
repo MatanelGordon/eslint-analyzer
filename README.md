@@ -50,6 +50,8 @@ pnpm install
 pnpm start
 ```
 
+<img width="780" height="424" alt="image" src="https://github.com/user-attachments/assets/36704dd8-c990-436a-97c4-72991e845701" />
+
 The application will be available at `http://localhost:3000`
 
 ### 2. Generate ESLint JSON Files
