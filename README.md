@@ -156,4 +156,4 @@ ORDER BY project_name, occurrences DESC;
 
 Just kidding, there's no contribution process! 😄
 
-But if you find this tool useful, feel free to fork it and make it your own.
+But if you find this tool useful and want to improve it, send me an email.
