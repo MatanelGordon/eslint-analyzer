@@ -67,8 +67,9 @@ eslint packages/backend --format json --output-file backend.json
 
 1. Open the web interface at `http://localhost:3000`
 2. Upload your JSON file(s) using the file picker
-3. Click "Process" to import the data
-4. Multiple files can be uploaded for monorepo analysis
+3. **Optional**: Enter your project's root directory name to convert absolute file paths to relative paths (removes usernames and system-specific paths)
+4. Click "Process" to import the data
+5. Multiple files can be uploaded for monorepo analysis
 
 ## Useful Queries
 

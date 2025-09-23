@@ -20,15 +20,15 @@ const processMessage = (
 	};
 };
 
-const toMessages = (result, projectName) => {
+const toMessages = (result, projectName, rootDir) => {
 	const { messages, suppressedMessages, usedDeprecatedRules, filePath } =
 		result;
-
+    const normalizedFilePath = rootDir ? filePath.split(rootDir).at(1) ?? filePath : filePath
 	return [
 		...messages.map(msg =>
 			processMessage(
 				msg,
-				filePath,
+				normalizedFilePath,
 				usedDeprecatedRules,
 				projectName,
 				false
@@ -37,7 +37,7 @@ const toMessages = (result, projectName) => {
 		...suppressedMessages.map(msg =>
 			processMessage(
 				msg,
-				filePath,
+				normalizedFilePath,
 				usedDeprecatedRules,
 				projectName,
 				true
@@ -46,7 +46,7 @@ const toMessages = (result, projectName) => {
 	];
 };
 
-export const processResults = (results, projectName) => {
-	return results.flatMap(result => toMessages(result, projectName));
+export const processResults = (results, projectName, rootDir) => {
+	return results.flatMap(result => toMessages(result, projectName, rootDir));
 };
 

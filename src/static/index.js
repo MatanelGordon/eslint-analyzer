@@ -3,6 +3,7 @@ import notifier from './notifier.js';
 import { getFileContents, getFileName, initializeFileLabel } from './utils.js';
 const form = document.getElementById('uploadForm');
 const fileInput = document.getElementById('fileInput');
+const rootDirInput = document.getElementById('rootDirInput');
 
 initializeFileLabel(fileInput);
 form.addEventListener('submit', onSend);
@@ -71,6 +72,7 @@ async function processFile(content, project, id = null) {
 			content,
 			project,
 			id,
+            rootDir: rootDirInput.value.trim(),
 		}),
 	});
 

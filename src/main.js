@@ -26,11 +26,11 @@ app.get('/', (_req, res) => {
 
 app.post('/process', async (req, res) => {
 	const data = req.body;
-	const { content, project, id } = data;
+	const { content, project, id, rootDir } = data;
 	const dbId = id || uuidv4();
 
-	const messages = processResults(content, project);
 	const db = await createDB(dbId);
+	const messages = processResults(content, project, rootDir);
 
 	try {
 		for (const message of messages) {
@@ -50,6 +50,7 @@ app.listen(3000, '0.0.0.0', err => {
 
 	console.log('Server is running on http://0.0.0.0:3000');
 });
+
 
 
 
