@@ -42,7 +42,7 @@ The tool creates a DuckDB table with the following columns:
 ### 1. Run the Application
 
 ```bash
-# Using Docker (coming soon)
+# Using Docker
 docker run -p 3000:3000 eslint-analyzer
 
 # Or run locally
